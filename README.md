@@ -1,1 +1,1 @@
-# triyadijasmine.github.io
+# triyadijasmine
